@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> **This repository has moved.** notion-tracker-mcp is now the `notion-tracker-mcp/` folder of [autonomous-career-suite](https://github.com/AhmedKhalifa3/autonomous-career-suite/tree/main/notion-tracker-mcp), with its full history. This repository is archived and read-only; please open issues and pull requests there.
+
 # Notion Job Tracker MCP Server 💼
 
 > An intelligent, autonomous Model Context Protocol (MCP) server that connects your AI assistant (Claude Desktop, Cursor, Antigravity) to Notion to scout fresh job leads, track applications, upload tailored CVs, compute pipeline analytics, draft recruiter follow-ups, and generate pre-interview cheat sheets.
